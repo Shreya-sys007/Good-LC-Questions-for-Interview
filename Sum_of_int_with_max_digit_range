@@ -1,6 +1,11 @@
 //We need to find the sum of integers, in a given array, with maximim digit range
 //TC: O(n)
 //SC: O(1)
+//LOGIC: find the maximum range for each arr[i] and then for the one having maximum range, add it to sum.
+//If the array contains no.s with range = 0 only....sum them up as maximum range = 0 then
+//So use range>= maxim 
+
+
 #include<bits/stdc++.h>
 using namespace std;
 
@@ -20,7 +25,7 @@ int main() {
             temp/= 10;
         }
         int range = maxi-mini;
-        if(range > maxim){
+        if(range >= maxim){
             maxim = range;
             sum += x;
         }
